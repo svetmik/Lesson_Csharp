@@ -1,12 +1,10 @@
 ﻿
-//using Lesson1;
-//MMath _lclMath = new MMath();
-//Console.WriteLine(_lclMath.factorial(5));
-//Console.WriteLine(_lclMath.Max(new int[] {5, 6, 7, 8}));
-//Console.WriteLine(_lclMath.Min(new int[] { 1, 2, 3}));
+using Lesson1;
+
+MMath _lclMath = new MMath();
 
 
-Console.WriteLine("Введите размер массива: ");
+Console.WriteLine("Пользователь, введите размер массива: ");
 
 var count = int.Parse(Console.ReadLine());
 var array = new int [count];
@@ -22,5 +20,9 @@ foreach (var elm in array)
     Console.WriteLine(elm);
 }
 
+
+Console.WriteLine("Max: " + _lclMath.Max(array));
+Console.WriteLine("Min: " + _lclMath.Min(array));
+Console.WriteLine("Sum: " + _lclMath.Sum(array));
 
 
