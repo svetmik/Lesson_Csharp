@@ -6,11 +6,11 @@ MMath _lclMath = new MMath();
 
 Console.WriteLine("Пользователь, введите размер массива: ");
 
-var count = int.Parse(Console.ReadLine());
-var array = new int [count];
+
+var array = new int [int.Parse(Console.ReadLine())];
 
 
-for (int i = 0; i < count; i++)
+for (int i = 0; i < array.Length; i++)
 {
     array[i] = int.Parse(Console.ReadLine());
 }
@@ -18,6 +18,7 @@ for (int i = 0; i < count; i++)
 foreach (var elm in array)
 {
     Console.WriteLine(elm);
+    Console.WriteLine(_lclMath.factorial(elm));
 }
 
 
